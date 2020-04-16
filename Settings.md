@@ -1,0 +1,1 @@
+If you need to reset the settings, simply delete the .yml file and reload the Minecraft server and it will regenerate.
